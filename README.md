@@ -1,52 +1,43 @@
 # Campus Lost & Found
 
-Tovuti ya Lost & Found Management System kwa wanafunzi na wafanyakazi wa chuo.
+Responsive campus lost-and-found application built with HTML, CSS, JavaScript and Supabase (Postgres + Storage).
 
 ## Features
 
-- Homepage na utafutaji wa haraka
-- Kuripoti lost items na found items
-- Utafutaji kwa jina, eneo, aina na status
-- Ukurasa wa maelezo ya kila kitu
-- Admin dashboard ya kusimamia ripoti
-- Kuongeza, kufuta na kuweka kitunachorudishwa kuwa recovered
-- LocalStorage kwa data
-- Responsive kwa desktop, tablet na mobile
+- Shared Supabase database for lost/found reports, filters and details
+- Supabase Storage uploads for item images
+- Admin sign-in and protected report update/delete actions
+- Responsive pages for mobile, tablet and desktop
+
+## Set up Supabase
+
+1. Open the Supabase project and go to **SQL Editor**.
+2. Run all SQL in `supabase-schema.sql`. It creates the tables, indexes, Storage bucket, demo rows and Row Level Security policies.
+3. In **Authentication > Users**, create an admin user and confirm its email if required.
+4. Copy that user's UUID and run `insert into public.admin_users (user_id) values ('AUTH_USER_UUID');` in SQL Editor.
+5. `supabase-config.js` contains the project's URL and **publishable** key. Publishable keys are intended for browser use; never put a `service_role` or secret key in this file.
+
+The website can publicly read reports and submit reports. Only signed-in user IDs in `admin_users` can update or delete records. Use realistic test contacts when running the demo because public reports are visible to visitors.
 
 ## Run locally
 
-1. Download or clone the repository.
-2. Open `index.html` in a modern browser.
-
-Alternatively, run a local server:
-
 ```bash
+git clone https://github.com/careenoh/lost-found-campus.git
 cd lost-found-campus
 python3 -m http.server 8080
 ```
 
-Open `http://localhost:8080`.
+Open `http://localhost:8080`. The static pages require internet access to use Supabase. Other than the Supabase project, no package or paid service is required.
 
-No internet connection or external package is required after the files are downloaded.
+## Test
 
-## Testing
+1. Run the SQL setup and confirm demo records appear on the homepage.
+2. Search by an item name or location; test category and status filters.
+3. Submit a lost report and a found report; check that each is saved after reload.
+4. Upload a small JPG/PNG/WebP/GIF image (maximum 4 MB) and verify item details.
+5. Sign in at `admin.html` with the authorized user, mark an item recovered, delete a test report, and verify changes after reload.
+6. Submit an invalid form and verify browser validation prevents saving.
 
-1. Open the homepage and confirm sample statistics and cards.
-2. Search for "laptop", "library", or "Samsung".
-3. Open Lost or Found page and submit a valid report.
-4. Upload a small image and confirm it appears on item details.
-5. Open item details and confirm name, date, location, description and contact.
-6. Open `admin.html`, mark an item recovered, delete a report, and refresh.
-7. Test mobile and desktop layouts.
+## Publish
 
-## Publish online
-
-The project is suitable for GitHub Pages or any static hosting platform.
-
-For GitHub Pages:
-
-1. Push changes to the `main` branch.
-2. Open repository Settings > Pages.
-3. Select `Deploy from a branch`.
-4. Select `main` and `/ (root)`.
-5. Open the generated public URL.
+Push the files to GitHub and enable **Settings > Pages > Build and deployment > GitHub Actions**. The workflow at `.github/workflows/pages.yml` publishes the static site. Configure the Supabase project's allowed redirect URLs for the final public domain if you change the auth flow.
