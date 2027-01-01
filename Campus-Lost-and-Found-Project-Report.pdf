@@ -1,0 +1,967 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman /Encoding /WinAnsiEncoding >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold /Encoding /WinAnsiEncoding >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Italic /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Pages /Kids [7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 25 0 R 27 0 R 29 0 R 31 0 R 33 0 R 35 0 R] /Count 15 >>
+endobj
+6 0 obj
+<< /Length 1552 >>
+stream
+0.91 0.95 0.96 rg 0 0 595 842 re f
+0.09 0.16 0.23 rg 0 560 595 282 re f
+BT /F2 11 Tf 1.000 1.000 1.000 rg 1 0 0 1 58.00 739.00 Tm (WEB TECHNOLOGIES | INDIVIDUAL PROJECT) Tj ET
+BT /F2 29 Tf 1.000 1.000 1.000 rg 1 0 0 1 58.00 675.00 Tm (CAMPUS LOST & FOUND) Tj ET
+BT /F2 15 Tf 0.980 0.680 0.320 rg 1 0 0 1 58.00 642.00 Tm (LOST & FOUND MANAGEMENT SYSTEM) Tj ET
+0.96 0.58 0.18 rg 58 608 72 5 re f
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 535.00 Tm (Project Report | Web Technologies - Individual Semester Project) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 508.00 Tm (Institution: Institute of Accountancy Arusha \(IAA\)) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 481.00 Tm () Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 454.00 Tm (Student name: __________________________________________) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 427.00 Tm (Registration number: ____________________________________) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 400.00 Tm (Course / programme: _____________________________________) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 373.00 Tm (Submission date: ________________________________________) Tj ET
+BT /F2 11 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 286.00 Tm (Prepared as a project report draft.) Tj ET
+BT /F1 10 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 266.00 Tm (Complete student details and confirm the public deployment before submission.) Tj ET
+BT /F3 9 Tf 0.360 0.420 0.480 rg 1 0 0 1 58.00 45.00 Tm (Campus Lost & Found | Project Report) Tj ET
+
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 5 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 464 >>
+stream
+BT /F3 9 Tf 0.360 0.420 0.480 rg 1 0 0 1 58.00 29.00 Tm (Campus Lost & Found | Project Report) Tj ET
+BT /F3 9 Tf 0.360 0.420 0.480 rg 1 0 0 1 507.00 29.00 Tm (2) Tj ET
+0.8 w 0.83 0.87 0.89 RG 58 43 m 537 43 l S
+BT /F4 10 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 776.00 Tm (Prepared as a project report draft. Replace the blank student details and confirm the live) Tj ET
+BT /F4 10 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 761.00 Tm (deployment before submission.) Tj ET
+
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 5 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 1495 >>
+stream
+BT /F3 9 Tf 0.360 0.420 0.480 rg 1 0 0 1 58.00 29.00 Tm (Campus Lost & Found | Project Report) Tj ET
+BT /F3 9 Tf 0.360 0.420 0.480 rg 1 0 0 1 507.00 29.00 Tm (3) Tj ET
+0.8 w 0.83 0.87 0.89 RG 58 43 m 537 43 l S
+BT /F2 18 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 771.00 Tm (Contents) Tj ET
+1.2 w 0.93 0.48 0.16 RG 58 763 479 1.2 re f
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 745.00 Tm (- 1. Project introduction) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 724.00 Tm (- 2. Objectives) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 703.00 Tm (- 3. Intended users and user persona) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 682.00 Tm (- 4. SWOT analysis) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 661.00 Tm (- 5. Business Model Canvas) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 640.00 Tm (- 6. Stakeholders and requirements) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 619.00 Tm (- 7. System design and diagrams) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 598.00 Tm (- 8. Sitemap and interface wireframes) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 577.00 Tm (- 9. Implementation and value delivery) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 556.00 Tm (- 10. Testing and results) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 535.00 Tm (- 11. Deployment, limitations and future work) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 514.00 Tm (- 12. Conclusion and references) Tj ET
+
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 5 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Length 4491 >>
+stream
+BT /F3 9 Tf 0.360 0.420 0.480 rg 1 0 0 1 58.00 29.00 Tm (Campus Lost & Found | Project Report) Tj ET
+BT /F3 9 Tf 0.360 0.420 0.480 rg 1 0 0 1 507.00 29.00 Tm (4) Tj ET
+0.8 w 0.83 0.87 0.89 RG 58 43 m 537 43 l S
+BT /F2 18 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 771.00 Tm (1. Project introduction) Tj ET
+1.2 w 0.93 0.48 0.16 RG 58 763 479 1.2 re f
+BT /F2 13 Tf 0.830 0.390 0.090 rg 1 0 0 1 58.00 745.00 Tm (1.1 Project title) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 722.00 Tm (Campus Lost & Found: Lost and Found Management System for an Institution.) Tj ET
+BT /F2 13 Tf 0.830 0.390 0.090 rg 1 0 0 1 58.00 700.00 Tm (1.2 Background) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 677.00 Tm (Students and staff move between lecture rooms, laboratories, libraries, hostels and) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 659.00 Tm (other campus facilities every day. Personal belongings such as student cards,) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 641.00 Tm (phones, books, keys and bags may be misplaced or found by another member of the) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 623.00 Tm (community. Without one trusted place to publish reports, information is scattered) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 605.00 Tm (across notice boards, informal messaging groups and word of mouth. A person looking) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 587.00 Tm (for an item may not know where to search, while the person who found it may not) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 569.00 Tm (know how to reach its owner.) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 547.00 Tm (Campus Lost & Found provides a central, responsive website for publishing lost and) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 529.00 Tm (found reports. Each report records an item's name, category, description, date,) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 511.00 Tm (location and contact method, with an optional image. Visitors can search and filter) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 493.00 Tm (reports; administrators can review submissions and update recovery status.) Tj ET
+BT /F2 13 Tf 0.830 0.390 0.090 rg 1 0 0 1 58.00 471.00 Tm (1.3 Problem statement) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 448.00 Tm (The institution currently lacks a centralized and searchable channel for reporting) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 430.00 Tm (lost property and found items. This makes reports difficult to discover, follow up) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 412.00 Tm (and match. It can delay recovery, duplicate effort and leave valuable property) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 394.00 Tm (unclaimed. The proposed system addresses this problem through a shared online) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 376.00 Tm (report catalogue and controlled administrative management.) Tj ET
+BT /F2 13 Tf 0.830 0.390 0.090 rg 1 0 0 1 58.00 354.00 Tm (1.4 Project scope) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 331.00 Tm (The prototype is a static HTML, CSS and JavaScript website connected to Supabase) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 313.00 Tm (Postgres and Supabase Storage. It supports public viewing and submission, search) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 295.00 Tm (and filtering, item detail pages, optional image uploads, and authenticated) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 277.00 Tm (administrator actions. It does not provide verified identity matching, private) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 259.00 Tm (messaging, campus SSO, automated notifications or an independently verified) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 241.00 Tm (production deployment.) Tj ET
+BT /F2 18 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 214.00 Tm (2. Objectives) Tj ET
+1.2 w 0.93 0.48 0.16 RG 58 206 479 1.2 re f
+BT /F2 13 Tf 0.830 0.390 0.090 rg 1 0 0 1 58.00 188.00 Tm (2.1 General objective) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 165.00 Tm (To design and develop a responsive web-based system that helps members of an) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 147.00 Tm (institution report, search for and recover lost or found belongings.) Tj ET
+BT /F2 13 Tf 0.830 0.390 0.090 rg 1 0 0 1 58.00 125.00 Tm (2.2 Specific objectives) Tj ET
+
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 5 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R >> >> /Contents 12 0 R >>
+endobj
+14 0 obj
+<< /Length 5995 >>
+stream
+BT /F3 9 Tf 0.360 0.420 0.480 rg 1 0 0 1 58.00 29.00 Tm (Campus Lost & Found | Project Report) Tj ET
+BT /F3 9 Tf 0.360 0.420 0.480 rg 1 0 0 1 507.00 29.00 Tm (5) Tj ET
+0.8 w 0.83 0.87 0.89 RG 58 43 m 537 43 l S
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 776.00 Tm (- To provide a clear form for submitting a lost-item or found-item report with) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 71.00 758.00 Tm (the essential descriptive details.) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 737.00 Tm (- To make reports discoverable through search by item name and location, and) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 71.00 719.00 Tm (filters by category and status.) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 698.00 Tm (- To present an individual details page with item description, date, location,) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 71.00 680.00 Tm (image when available and contact information.) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 659.00 Tm (- To store reports persistently in a shared Supabase database and images in) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 71.00 641.00 Tm (Supabase Storage.) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 620.00 Tm (- To provide an administrator dashboard that restricts report deletion and) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 71.00 602.00 Tm (recovery-status changes to authorized administrators.) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 581.00 Tm (- To assess usability and core behaviour using form, search, persistence,) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 71.00 563.00 Tm (access-control and responsive-layout tests.) Tj ET
+BT /F2 18 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 537.00 Tm (3. Intended users and user persona) Tj ET
+1.2 w 0.93 0.48 0.16 RG 58 529 479 1.2 re f
+BT /F2 13 Tf 0.830 0.390 0.090 rg 1 0 0 1 58.00 511.00 Tm (3.1 User categories) Tj ET
+0.92 0.95 0.96 rg 58 465 479 26 re f
+0.78 0.83 0.86 RG 0.6 w 58 465 479 26 re S
+BT /F2 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 474.00 Tm (User category) Tj ET
+0.78 0.83 0.86 RG 0.5 w 181 465 m 181 491 l S
+BT /F2 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 186.00 474.00 Tm (Description) Tj ET
+0.78 0.83 0.86 RG 0.5 w 321 465 m 321 491 l S
+BT /F2 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 326.00 474.00 Tm (Main tasks) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 407 479 54 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 444.00 Tm (Regular user) Tj ET
+0.78 0.83 0.86 RG 0.5 w 181 407 m 181 461 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 186.00 444.00 Tm (Student, staff member or) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 186.00 430.00 Tm (other approved campus) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 186.00 416.00 Tm (community member.) Tj ET
+0.78 0.83 0.86 RG 0.5 w 321 407 m 321 461 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 326.00 444.00 Tm (Browse reports; search/filter; submit) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 326.00 430.00 Tm (lost/found report; contact a reporter.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 335 479 68 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 386.00 Tm (Administrator) Tj ET
+0.78 0.83 0.86 RG 0.5 w 181 335 m 181 403 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 186.00 386.00 Tm (Designated staff member) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 186.00 372.00 Tm (with an authenticated) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 186.00 358.00 Tm (Supabase account and an) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 186.00 344.00 Tm (admin_users record.) Tj ET
+0.78 0.83 0.86 RG 0.5 w 321 335 m 321 403 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 326.00 386.00 Tm (Review reports; mark an item recovered;) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 326.00 372.00 Tm (remove inappropriate or invalid reports;) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 326.00 358.00 Tm (monitor counts.) Tj ET
+BT /F2 13 Tf 0.830 0.390 0.090 rg 1 0 0 1 58.00 323.00 Tm (3.2 User persona) Tj ET
+0.92 0.95 0.96 rg 58 277 479 26 re f
+0.78 0.83 0.86 RG 0.6 w 58 277 479 26 re S
+BT /F2 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 286.00 Tm (Attribute) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 277 m 188 303 l S
+BT /F2 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 286.00 Tm (Persona) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 247 479 26 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 256.00 Tm (Name / age) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 247 m 188 273 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 256.00 Tm (Amina Mussa \(fictional\), 21 years old.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 217 479 26 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 226.00 Tm (Occupation) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 217 m 188 243 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 226.00 Tm (Undergraduate student at IAA.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 173 479 40 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 196.00 Tm (Goals) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 173 m 188 213 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 196.00 Tm (Find a lost student card or phone quickly and report a found) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 182.00 Tm (belonging responsibly.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 129 479 40 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 152.00 Tm (Needs) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 129 m 188 169 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 152.00 Tm (A mobile-friendly page, quick search, useful location/date details) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 138.00 Tm (and a safe contact route.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 85 479 40 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 108.00 Tm (Challenges) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 85 m 188 125 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 108.00 Tm (Campus messages are spread across different groups; descriptions) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 94.00 Tm (may be incomplete; she often uses a phone.) Tj ET
+
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 5 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R >> >> /Contents 14 0 R >>
+endobj
+16 0 obj
+<< /Length 5614 >>
+stream
+BT /F3 9 Tf 0.360 0.420 0.480 rg 1 0 0 1 58.00 29.00 Tm (Campus Lost & Found | Project Report) Tj ET
+BT /F3 9 Tf 0.360 0.420 0.480 rg 1 0 0 1 507.00 29.00 Tm (6) Tj ET
+0.8 w 0.83 0.87 0.89 RG 58 43 m 537 43 l S
+0.78 0.83 0.86 RG 0.6 w 58 739 479 40 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 762.00 Tm (Expectations) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 739 m 188 779 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 762.00 Tm (Reports remain available after reload, search results are relevant,) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 748.00 Tm (and the website explains how to follow up safely.) Tj ET
+BT /F2 18 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 722.00 Tm (4. SWOT analysis) Tj ET
+1.2 w 0.93 0.48 0.16 RG 58 714 479 1.2 re f
+0.92 0.95 0.96 rg 58 673 479 26 re f
+0.78 0.83 0.86 RG 0.6 w 58 673 479 26 re S
+BT /F2 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 682.00 Tm (Strengths) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 673 m 188 699 l S
+BT /F2 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 682.00 Tm (Weaknesses) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 615 479 54 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 652.00 Tm (One searchable catalogue) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 638.00 Tm (replaces scattered) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 624.00 Tm (informal reports.) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 615 m 188 669 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 652.00 Tm (Public reports expose the contact detail entered by the reporter.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 557 479 54 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 594.00 Tm (Responsive pages; simple) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 580.00 Tm (HTML/CSS/JavaScript) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 566.00 Tm (stack.) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 557 m 188 611 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 594.00 Tm (Browser-only static frontend depends on network access to Supabase.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 499 479 54 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 536.00 Tm (Shared database and image) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 522.00 Tm (storage persist beyond) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 508.00 Tm (one device.) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 499 m 188 553 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 536.00 Tm (No moderation queue, email verification or private chat is) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 522.00 Tm (implemented.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 441 479 54 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 478.00 Tm (Row Level Security limits) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 464.00 Tm (update/delete actions to) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 450.00 Tm (listed admins.) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 441 m 188 495 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 478.00 Tm (A public insert policy may receive spam without rate limiting or) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 464.00 Tm (CAPTCHA.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 411 479 26 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 420.00 Tm (Opportunities) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 411 m 188 437 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 420.00 Tm (Threats) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 339 479 68 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 390.00 Tm (Integrate campus) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 376.00 Tm (identity, email alerts) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 362.00 Tm (and department-specific) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 348.00 Tm (locations.) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 339 m 188 407 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 390.00 Tm (Spam, misleading reports or social engineering attempts.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 281 479 54 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 318.00 Tm (Add verified handover) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 304.00 Tm (workflow and analytics) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 290.00 Tm (for campus services.) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 281 m 188 335 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 318.00 Tm (Exposure of personal contact information or unsafe item handovers.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 223 479 54 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 260.00 Tm (Add multilingual UI,) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 246.00 Tm (accessibility testing and) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 232.00 Tm (moderated status history.) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 223 m 188 277 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 260.00 Tm (Misconfigured database policies or leaked privileged credentials.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 165 479 54 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 202.00 Tm (Partner with campus) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 188.00 Tm (security, library and) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 174.00 Tm (student services.) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 165 m 188 219 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 202.00 Tm (Service outages, quota changes, or third-party platform) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 188.00 Tm (availability.) Tj ET
+BT /F2 18 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 148.00 Tm (5. Business Model Canvas) Tj ET
+1.2 w 0.93 0.48 0.16 RG 58 140 479 1.2 re f
+
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 5 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R >> >> /Contents 16 0 R >>
+endobj
+18 0 obj
+<< /Length 6269 >>
+stream
+BT /F3 9 Tf 0.360 0.420 0.480 rg 1 0 0 1 58.00 29.00 Tm (Campus Lost & Found | Project Report) Tj ET
+BT /F3 9 Tf 0.360 0.420 0.480 rg 1 0 0 1 507.00 29.00 Tm (7) Tj ET
+0.8 w 0.83 0.87 0.89 RG 58 43 m 537 43 l S
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 776.00 Tm (The project is an institutional service rather than a commercial marketplace. Value) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 758.00 Tm (is delivered by reducing the effort required to publish, find and administer) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 740.00 Tm (reports. The initial prototype assumes that the institution provides the service as) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 722.00 Tm (a free community resource.) Tj ET
+0.92 0.95 0.96 rg 58 677 479 26 re f
+0.78 0.83 0.86 RG 0.6 w 58 677 479 26 re S
+BT /F2 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 686.00 Tm (Building block) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 677 m 188 703 l S
+BT /F2 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 686.00 Tm (Project description) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 633 479 40 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 656.00 Tm (Customer segments) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 633 m 188 673 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 656.00 Tm (Students; academic and administrative staff; campus security and) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 642.00 Tm (lost-property offices.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 589 479 40 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 612.00 Tm (Value propositions) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 589 m 188 629 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 612.00 Tm (Central, searchable and mobile-friendly reports; quicker discovery;) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 598.00 Tm (clear item details; controlled admin moderation.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 545 479 40 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 568.00 Tm (Channels) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 545 m 188 585 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 568.00 Tm (Public website link, campus portal, QR codes on notice boards,) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 554.00 Tm (student-services communications.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 501 479 40 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 524.00 Tm (Customer relationships) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 501 m 188 541 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 524.00 Tm (Self-service report/search; clear guidance; administrator support) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 510.00 Tm (through iaa@iaa.ac.tz and 074928817.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 457 479 40 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 480.00 Tm (Revenue streams) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 457 m 188 497 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 480.00 Tm (No direct revenue in the academic prototype. Institution-funded) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 466.00 Tm (service; no paid API or user fee is assumed.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 399 479 54 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 436.00 Tm (Key resources) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 399 m 188 453 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 436.00 Tm (Website source code; Supabase database and image bucket;) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 422.00 Tm (institutional hosting/domain; administrators; campus item/location) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 408.00 Tm (data.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 355 479 40 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 378.00 Tm (Key activities) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 355 m 188 395 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 378.00 Tm (Maintain website and database; review reports; remove inappropriate) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 364.00 Tm (posts; assist safe handovers; monitor system operation.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 311 479 40 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 334.00 Tm (Key partnerships) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 311 m 188 351 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 334.00 Tm (IAA student services, campus security, IT department, library,) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 320.00 Tm (hostel/department offices and Supabase as a hosting provider.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 267 479 40 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 290.00 Tm (Cost structure) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 267 m 188 307 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 290.00 Tm (Staff moderation time; hosting and database usage; domain, support) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 276.00 Tm (and maintenance; user awareness and training.) Tj ET
+BT /F2 18 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 250.00 Tm (6. Stakeholders and requirements) Tj ET
+1.2 w 0.93 0.48 0.16 RG 58 242 479 1.2 re f
+BT /F2 13 Tf 0.830 0.390 0.090 rg 1 0 0 1 58.00 224.00 Tm (6.1 Stakeholders) Tj ET
+0.92 0.95 0.96 rg 58 178 479 26 re f
+0.78 0.83 0.86 RG 0.6 w 58 178 479 26 re S
+BT /F2 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 187.00 Tm (Stakeholder) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 178 m 188 204 l S
+BT /F2 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 187.00 Tm (Interest / responsibility) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 148 479 26 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 157.00 Tm (Students and staff) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 148 m 188 174 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 157.00 Tm (Submit accurate reports, search catalogue and arrange safe return.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 90 479 54 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 127.00 Tm (Institution) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 113.00 Tm (administration / student) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 99.00 Tm (services) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 90 m 188 144 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 127.00 Tm (Own service policy, appoint administrators and support community) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 113.00 Tm (adoption.) Tj ET
+
+endstream
+endobj
+19 0 obj
+<< /Type /Page /Parent 5 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R >> >> /Contents 18 0 R >>
+endobj
+20 0 obj
+<< /Length 5194 >>
+stream
+BT /F3 9 Tf 0.360 0.420 0.480 rg 1 0 0 1 58.00 29.00 Tm (Campus Lost & Found | Project Report) Tj ET
+BT /F3 9 Tf 0.360 0.420 0.480 rg 1 0 0 1 507.00 29.00 Tm (8) Tj ET
+0.8 w 0.83 0.87 0.89 RG 58 43 m 537 43 l S
+0.78 0.83 0.86 RG 0.6 w 58 739 479 40 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 762.00 Tm (Campus security /) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 748.00 Tm (lost-property office) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 739 m 188 779 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 762.00 Tm (Safely retain valuable items, verify claimants and assist handover.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 695 479 40 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 718.00 Tm (System administrator / IT) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 695 m 188 735 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 718.00 Tm (Manage access, database policies, deployment, backups and incident) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 704.00 Tm (response.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 651 479 40 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 674.00 Tm (Supabase service) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 651 m 188 691 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 674.00 Tm (Provides database, authentication and object storage used by the) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 660.00 Tm (prototype.) Tj ET
+BT /F2 13 Tf 0.830 0.390 0.090 rg 1 0 0 1 58.00 639.00 Tm (6.2 Functional requirements) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 616.00 Tm (- FR-01: The system shall allow a visitor to view recent lost and found) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 71.00 598.00 Tm (reports.) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 577.00 Tm (- FR-02: The system shall allow a visitor to submit a lost or found report with) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 71.00 559.00 Tm (name, category, description, location, date and contact details.) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 538.00 Tm (- FR-03: The system shall allow an optional image upload in supported image) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 71.00 520.00 Tm (formats, up to 4 MB.) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 499.00 Tm (- FR-04: The system shall allow reports to be searched by item name,) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 71.00 481.00 Tm (description or location.) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 460.00 Tm (- FR-05: The system shall allow filtering by item category and) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 71.00 442.00 Tm (lost/found/recovered status.) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 421.00 Tm (- FR-06: The system shall display an individual report's description, date,) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 71.00 403.00 Tm (location, image and contact method.) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 382.00 Tm (- FR-07: The system shall allow an authorized administrator to mark a report as) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 71.00 364.00 Tm (recovered or revert that status.) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 343.00 Tm (- FR-08: The system shall allow an authorized administrator to delete an) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 71.00 325.00 Tm (inappropriate report.) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 304.00 Tm (- FR-09: The system shall show report totals and recovered-item totals on the) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 71.00 286.00 Tm (homepage and admin dashboard.) Tj ET
+BT /F2 13 Tf 0.830 0.390 0.090 rg 1 0 0 1 58.00 265.00 Tm (6.3 Non-functional requirements) Tj ET
+0.92 0.95 0.96 rg 58 219 479 26 re f
+0.78 0.83 0.86 RG 0.6 w 58 219 479 26 re S
+BT /F2 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 228.00 Tm (ID) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 219 m 188 245 l S
+BT /F2 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 228.00 Tm (Requirement) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 175 479 40 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 198.00 Tm (NFR-01 Usability) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 175 m 188 215 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 198.00 Tm (Navigation, labels and form feedback shall be understandable to a) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 184.00 Tm (first-time campus user.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 131 479 40 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 154.00 Tm (NFR-02 Responsiveness) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 131 m 188 171 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 154.00 Tm (Core layouts shall reflow for mobile, tablet and desktop screen) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 140.00 Tm (sizes.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 87 479 40 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 110.00 Tm (NFR-03 Security) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 87 m 188 127 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 110.00 Tm (RLS shall permit public reading/insertion only; update and delete) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 96.00 Tm (require an authenticated user registered in admin_users.) Tj ET
+
+endstream
+endobj
+21 0 obj
+<< /Type /Page /Parent 5 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R >> >> /Contents 20 0 R >>
+endobj
+22 0 obj
+<< /Length 4724 >>
+stream
+BT /F3 9 Tf 0.360 0.420 0.480 rg 1 0 0 1 58.00 29.00 Tm (Campus Lost & Found | Project Report) Tj ET
+BT /F3 9 Tf 0.360 0.420 0.480 rg 1 0 0 1 507.00 29.00 Tm (9) Tj ET
+0.8 w 0.83 0.87 0.89 RG 58 43 m 537 43 l S
+0.78 0.83 0.86 RG 0.6 w 58 739 479 40 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 762.00 Tm (NFR-04 Data integrity) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 739 m 188 779 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 762.00 Tm (Database constraints shall enforce required fields, valid status) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 748.00 Tm (and bounded text lengths.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 695 479 40 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 718.00 Tm (NFR-05 Performance) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 695 m 188 735 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 718.00 Tm (Common list/search pages should load a modest report list without) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 704.00 Tm (unnecessary dependencies or paid APIs.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 651 479 40 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 674.00 Tm (NFR-06 Availability) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 651 m 188 691 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 674.00 Tm (The static site and Supabase must be reachable over HTTPS for) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 660.00 Tm (shared database features to work.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 607 479 40 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 630.00 Tm (NFR-07 Privacy) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 607 m 188 647 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 630.00 Tm (Users shall be advised not to publish PINs or secrets; public) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 616.00 Tm (contact fields are disclosed to site visitors.) Tj ET
+BT /F2 18 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 590.00 Tm (7. System design and diagrams) Tj ET
+1.2 w 0.93 0.48 0.16 RG 58 582 479 1.2 re f
+BT /F2 13 Tf 0.830 0.390 0.090 rg 1 0 0 1 58.00 564.00 Tm (7.1 Use Case Diagram) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 541.00 Tm (Primary actors are the Regular User and Administrator. Administrator is a) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 523.00 Tm (privileged user who can also view reports. Public users cannot perform privileged) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 505.00 Tm (management actions.) Tj ET
+BT /F2 13 Tf 0.830 0.390 0.090 rg 1 0 0 1 58.00 483.00 Tm (7.2 Data Flow Diagram - Context Diagram) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 460.00 Tm (The system is treated as one process. Users supply report and search data; the) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 442.00 Tm (system returns matching reports and contact details. Administrators authenticate) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 424.00 Tm (and submit management actions. Supabase provides persistent data and image storage.) Tj ET
+BT /F2 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 402.00 Tm (Context DFD) Tj ET
+0.91 0.95 0.96 rg 215.5 271 164 62 re f
+0.6 w 0.3 0.42 0.5 RG 215.5 271 164 62 re S
+BT /F2 11 Tf 0.090 0.160 0.230 rg 1 0 0 1 233.50 307.00 Tm (Campus Lost & Found) Tj ET
+BT /F2 11 Tf 0.090 0.160 0.230 rg 1 0 0 1 259.50 290.00 Tm (Web System) Tj ET
+0.9 w 0.97 0.98 0.98 rg 66 282 100 40 re f
+0.5 w 0.35 0.44 0.51 RG 66 282 100 40 re S
+BT /F2 10 Tf 0.090 0.160 0.230 rg 1 0 0 1 78.00 298.00 Tm (Regular user) Tj ET
+0.9 w 0.97 0.98 0.98 rg 429 282 100 40 re f
+0.5 w 0.35 0.44 0.51 RG 429 282 100 40 re S
+BT /F2 10 Tf 0.090 0.160 0.230 rg 1 0 0 1 441.00 298.00 Tm (Administrator) Tj ET
+0.9 w 0.97 0.98 0.98 rg 251.5 176 100 40 re f
+0.5 w 0.35 0.44 0.51 RG 251.5 176 100 40 re S
+BT /F2 10 Tf 0.090 0.160 0.230 rg 1 0 0 1 263.50 192.00 Tm (Supabase) Tj ET
+0.8 w 0.35 0.44 0.51 RG 166 302 m 215.5 302 l S
+0.8 w 0.35 0.44 0.51 RG 379.5 302 m 429 302 l S
+0.8 w 0.35 0.44 0.51 RG 297.5 271 m 297.5 216 l S
+BT /F3 8.5 Tf 0.090 0.160 0.230 rg 1 0 0 1 70.00 317.00 Tm (Report / search) Tj ET
+BT /F3 8.5 Tf 0.090 0.160 0.230 rg 1 0 0 1 393.50 317.00 Tm (Review / manage) Tj ET
+BT /F3 8.5 Tf 0.090 0.160 0.230 rg 1 0 0 1 304.50 230.00 Tm (Read / write data) Tj ET
+BT /F2 13 Tf 0.830 0.390 0.090 rg 1 0 0 1 58.00 203.00 Tm (7.3 Entity Relationship Diagram) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 180.00 Tm (The current prototype stores reporter contact information in each report instead of) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 162.00 Tm (a separate public profile. The admin_users table maps authorized authentication) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 144.00 Tm (user IDs to management access.) Tj ET
+
+endstream
+endobj
+23 0 obj
+<< /Type /Page /Parent 5 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R >> >> /Contents 22 0 R >>
+endobj
+24 0 obj
+<< /Length 6593 >>
+stream
+BT /F3 9 Tf 0.360 0.420 0.480 rg 1 0 0 1 58.00 29.00 Tm (Campus Lost & Found | Project Report) Tj ET
+BT /F3 9 Tf 0.360 0.420 0.480 rg 1 0 0 1 507.00 29.00 Tm (10) Tj ET
+0.8 w 0.83 0.87 0.89 RG 58 43 m 537 43 l S
+BT /F2 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 776.00 Tm (Entity Relationship Diagram) Tj ET
+0.5 w 0.35 0.44 0.51 RG 66 623 210 125 re S
+0.91 0.95 0.96 rg 66 727 210 21 re f
+BT /F2 9.5 Tf 0.090 0.160 0.230 rg 1 0 0 1 74.00 733.00 Tm (campus_items) Tj ET
+BT /F3 9.5 Tf 0.090 0.160 0.230 rg 1 0 0 1 74.00 719.00 Tm (PK id: UUID) Tj ET
+BT /F3 9.5 Tf 0.090 0.160 0.230 rg 1 0 0 1 74.00 705.00 Tm (title, category) Tj ET
+BT /F3 9.5 Tf 0.090 0.160 0.230 rg 1 0 0 1 74.00 691.00 Tm (status, item_date) Tj ET
+BT /F3 9.5 Tf 0.090 0.160 0.230 rg 1 0 0 1 74.00 677.00 Tm (location, description) Tj ET
+BT /F3 9.5 Tf 0.090 0.160 0.230 rg 1 0 0 1 74.00 663.00 Tm (reporter, contact) Tj ET
+BT /F3 9.5 Tf 0.090 0.160 0.230 rg 1 0 0 1 74.00 649.00 Tm (image_url, recovered) Tj ET
+BT /F3 9.5 Tf 0.090 0.160 0.230 rg 1 0 0 1 74.00 635.00 Tm (created_at) Tj ET
+0.5 w 0.35 0.44 0.51 RG 319 657 210 91 re S
+0.91 0.95 0.96 rg 319 727 210 21 re f
+BT /F2 9.5 Tf 0.090 0.160 0.230 rg 1 0 0 1 327.00 733.00 Tm (admin_users) Tj ET
+BT /F3 9.5 Tf 0.090 0.160 0.230 rg 1 0 0 1 327.00 719.00 Tm (PK/FK user_id) Tj ET
+BT /F3 9.5 Tf 0.090 0.160 0.230 rg 1 0 0 1 327.00 705.00 Tm (-> auth.users.id) Tj ET
+BT /F3 9.5 Tf 0.090 0.160 0.230 rg 1 0 0 1 327.00 691.00 Tm (created_at) Tj ET
+0.8 w 0.35 0.44 0.51 RG 276 693 m 319 693 l S
+BT /F3 8.5 Tf 0.090 0.160 0.230 rg 1 0 0 1 283.00 700.00 Tm (admin membership \(auth user id\)) Tj ET
+BT /F2 13 Tf 0.830 0.390 0.090 rg 1 0 0 1 58.00 598.00 Tm (7.4 Data dictionary) Tj ET
+0.92 0.95 0.96 rg 58 552 479 26 re f
+0.78 0.83 0.86 RG 0.6 w 58 552 479 26 re S
+BT /F2 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 561.00 Tm (Entity / field) Tj ET
+0.78 0.83 0.86 RG 0.5 w 181 552 m 181 578 l S
+BT /F2 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 186.00 561.00 Tm (Type / rule) Tj ET
+0.78 0.83 0.86 RG 0.5 w 321 552 m 321 578 l S
+BT /F2 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 326.00 561.00 Tm (Purpose) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 522 479 26 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 531.00 Tm (campus_items.id) Tj ET
+0.78 0.83 0.86 RG 0.5 w 181 522 m 181 548 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 186.00 531.00 Tm (UUID primary key) Tj ET
+0.78 0.83 0.86 RG 0.5 w 321 522 m 321 548 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 326.00 531.00 Tm (Unique report identifier.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 492 479 26 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 501.00 Tm (title, category) Tj ET
+0.78 0.83 0.86 RG 0.5 w 181 492 m 181 518 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 186.00 501.00 Tm (Text; required) Tj ET
+0.78 0.83 0.86 RG 0.5 w 321 492 m 321 518 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 326.00 501.00 Tm (Item name and selected category.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 462 479 26 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 471.00 Tm (status) Tj ET
+0.78 0.83 0.86 RG 0.5 w 181 462 m 181 488 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 186.00 471.00 Tm (Text: lost or found) Tj ET
+0.78 0.83 0.86 RG 0.5 w 321 462 m 321 488 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 326.00 471.00 Tm (Original report type.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 432 479 26 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 441.00 Tm (item_date) Tj ET
+0.78 0.83 0.86 RG 0.5 w 181 432 m 181 458 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 186.00 441.00 Tm (Date) Tj ET
+0.78 0.83 0.86 RG 0.5 w 321 432 m 321 458 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 326.00 441.00 Tm (Date lost or found.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 402 479 26 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 411.00 Tm (location, description) Tj ET
+0.78 0.83 0.86 RG 0.5 w 181 402 m 181 428 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 186.00 411.00 Tm (Text; required) Tj ET
+0.78 0.83 0.86 RG 0.5 w 321 402 m 321 428 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 326.00 411.00 Tm (Where it happened and item details.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 358 479 40 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 381.00 Tm (reporter, contact) Tj ET
+0.78 0.83 0.86 RG 0.5 w 181 358 m 181 398 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 186.00 381.00 Tm (Text; required) Tj ET
+0.78 0.83 0.86 RG 0.5 w 321 358 m 321 398 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 326.00 381.00 Tm (Reporter display name and public) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 326.00 367.00 Tm (follow-up method.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 314 479 40 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 337.00 Tm (image_url) Tj ET
+0.78 0.83 0.86 RG 0.5 w 181 314 m 181 354 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 186.00 337.00 Tm (Nullable text) Tj ET
+0.78 0.83 0.86 RG 0.5 w 321 314 m 321 354 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 326.00 337.00 Tm (Public URL of optional image in) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 326.00 323.00 Tm (item-images bucket.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 284 479 26 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 293.00 Tm (recovered) Tj ET
+0.78 0.83 0.86 RG 0.5 w 181 284 m 181 310 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 186.00 293.00 Tm (Boolean, default false) Tj ET
+0.78 0.83 0.86 RG 0.5 w 321 284 m 321 310 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 326.00 293.00 Tm (Administrative recovery status.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 254 479 26 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 263.00 Tm (created_at) Tj ET
+0.78 0.83 0.86 RG 0.5 w 181 254 m 181 280 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 186.00 263.00 Tm (Timestamp, default now\(\)) Tj ET
+0.78 0.83 0.86 RG 0.5 w 321 254 m 321 280 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 326.00 263.00 Tm (Report creation order and audit context.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 210 479 40 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 233.00 Tm (admin_users.user_id) Tj ET
+0.78 0.83 0.86 RG 0.5 w 181 210 m 181 250 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 186.00 233.00 Tm (UUID PK / auth.users FK) Tj ET
+0.78 0.83 0.86 RG 0.5 w 321 210 m 321 250 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 326.00 233.00 Tm (Authentication identity allowed to manage) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 326.00 219.00 Tm (reports.) Tj ET
+BT /F2 18 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 193.00 Tm (8. Sitemap and interface wireframes) Tj ET
+1.2 w 0.93 0.48 0.16 RG 58 185 479 1.2 re f
+BT /F2 13 Tf 0.830 0.390 0.090 rg 1 0 0 1 58.00 167.00 Tm (8.1 Sitemap) Tj ET
+
+endstream
+endobj
+25 0 obj
+<< /Type /Page /Parent 5 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R >> >> /Contents 24 0 R >>
+endobj
+26 0 obj
+<< /Length 3722 >>
+stream
+BT /F3 9 Tf 0.360 0.420 0.480 rg 1 0 0 1 58.00 29.00 Tm (Campus Lost & Found | Project Report) Tj ET
+BT /F3 9 Tf 0.360 0.420 0.480 rg 1 0 0 1 507.00 29.00 Tm (11) Tj ET
+0.8 w 0.83 0.87 0.89 RG 58 43 m 537 43 l S
+BT /F2 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 776.00 Tm (Website Sitemap) Tj ET
+0.91 0.95 0.96 rg 223 724 150 30 re f
+0.5 w 0.35 0.44 0.51 RG 223 724 150 30 re S
+BT /F2 11 Tf 0.090 0.160 0.230 rg 1 0 0 1 268.00 734.00 Tm (Home) Tj ET
+0.5 w 0.35 0.44 0.51 RG 58.0 671 113.75 34 re S
+BT /F1 9.5 Tf 0.090 0.160 0.230 rg 1 0 0 1 66.00 684.00 Tm (Search items) Tj ET
+0.5 w 0.35 0.44 0.51 RG 298 705 m 298 717 l 114.875 717 l 114.875 705 l S
+0.5 w 0.35 0.44 0.51 RG 179.75 671 113.75 34 re S
+BT /F1 9.5 Tf 0.090 0.160 0.230 rg 1 0 0 1 187.75 684.00 Tm (Report lost) Tj ET
+0.5 w 0.35 0.44 0.51 RG 298 705 m 298 717 l 236.625 717 l 236.625 705 l S
+0.5 w 0.35 0.44 0.51 RG 301.5 671 113.75 34 re S
+BT /F1 9.5 Tf 0.090 0.160 0.230 rg 1 0 0 1 309.50 684.00 Tm (Report found) Tj ET
+0.5 w 0.35 0.44 0.51 RG 298 705 m 298 717 l 358.375 717 l 358.375 705 l S
+0.5 w 0.35 0.44 0.51 RG 423.25 671 113.75 34 re S
+BT /F1 9.5 Tf 0.090 0.160 0.230 rg 1 0 0 1 431.25 684.00 Tm (About) Tj ET
+0.5 w 0.35 0.44 0.51 RG 298 705 m 298 717 l 480.125 717 l 480.125 705 l S
+BT /F2 13 Tf 0.830 0.390 0.090 rg 1 0 0 1 58.00 652.00 Tm (8.2 Wireframes and interface layouts) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 629.00 Tm (The following low-fidelity wireframes document four key page layouts. They are) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 611.00 Tm (report wireframes, not captured screenshots of the deployed site.) Tj ET
+BT /F2 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 589.00 Tm (Wireframe A - Homepage) Tj ET
+0.70 w 0.38 0.47 0.55 RG 64 392 467 184 re S
+0.90 0.93 0.94 rg 64 552 467 24 re f
+BT /F3 9.2 Tf 0.120 0.200 0.270 rg 1 0 0 1 74.00 559.00 Tm (CAMPUS LOST & FOUND | Home | Search | Report | About) Tj ET
+BT /F3 9.2 Tf 0.120 0.200 0.270 rg 1 0 0 1 74.00 541.00 Tm (Welcome: report or find a campus belonging) Tj ET
+BT /F3 9.2 Tf 0.120 0.200 0.270 rg 1 0 0 1 74.00 523.00 Tm ([ Search item or location __________________ ] [Search]) Tj ET
+BT /F3 9.2 Tf 0.120 0.200 0.270 rg 1 0 0 1 74.00 505.00 Tm ([ Report Lost ]  [ Report Found ]) Tj ET
+BT /F3 9.2 Tf 0.120 0.200 0.270 rg 1 0 0 1 74.00 487.00 Tm (Statistics: total reports | recovered | always available) Tj ET
+BT /F3 9.2 Tf 0.120 0.200 0.270 rg 1 0 0 1 74.00 469.00 Tm (Recently lost: [item card] [item card] [item card]) Tj ET
+BT /F3 9.2 Tf 0.120 0.200 0.270 rg 1 0 0 1 74.00 451.00 Tm (Recently found: [item card] [item card] [item card]) Tj ET
+BT /F3 9.2 Tf 0.120 0.200 0.270 rg 1 0 0 1 74.00 433.00 Tm (Footer: navigation | iaa@iaa.ac.tz | 074928817) Tj ET
+BT /F2 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 373.00 Tm (Wireframe B - Search Results) Tj ET
+0.70 w 0.38 0.47 0.55 RG 64 176 467 184 re S
+0.90 0.93 0.94 rg 64 336 467 24 re f
+BT /F3 9.2 Tf 0.120 0.200 0.270 rg 1 0 0 1 74.00 343.00 Tm (Header and navigation) Tj ET
+BT /F3 9.2 Tf 0.120 0.200 0.270 rg 1 0 0 1 74.00 325.00 Tm (Heading: Find an item) Tj ET
+BT /F3 9.2 Tf 0.120 0.200 0.270 rg 1 0 0 1 74.00 307.00 Tm ([Search name/location] [Category v] [Status v]) Tj ET
+BT /F3 9.2 Tf 0.120 0.200 0.270 rg 1 0 0 1 74.00 289.00 Tm (Results count                                          Clear filters) Tj ET
+BT /F3 9.2 Tf 0.120 0.200 0.270 rg 1 0 0 1 74.00 271.00 Tm ([Image] Item name / status / date / location / View details) Tj ET
+BT /F3 9.2 Tf 0.120 0.200 0.270 rg 1 0 0 1 74.00 253.00 Tm ([Image] Item name / status / date / location / View details) Tj ET
+BT /F3 9.2 Tf 0.120 0.200 0.270 rg 1 0 0 1 74.00 235.00 Tm ([Image] Item name / status / date / location / View details) Tj ET
+
+endstream
+endobj
+27 0 obj
+<< /Type /Page /Parent 5 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R >> >> /Contents 26 0 R >>
+endobj
+28 0 obj
+<< /Length 4093 >>
+stream
+BT /F3 9 Tf 0.360 0.420 0.480 rg 1 0 0 1 58.00 29.00 Tm (Campus Lost & Found | Project Report) Tj ET
+BT /F3 9 Tf 0.360 0.420 0.480 rg 1 0 0 1 507.00 29.00 Tm (12) Tj ET
+0.8 w 0.83 0.87 0.89 RG 58 43 m 537 43 l S
+BT /F2 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 776.00 Tm (Wireframe C - Report Form) Tj ET
+0.70 w 0.38 0.47 0.55 RG 64 579 467 184 re S
+0.90 0.93 0.94 rg 64 739 467 24 re f
+BT /F3 9.2 Tf 0.120 0.200 0.270 rg 1 0 0 1 74.00 746.00 Tm (Header and navigation) Tj ET
+BT /F3 9.2 Tf 0.120 0.200 0.270 rg 1 0 0 1 74.00 728.00 Tm (Heading: Tell us about an item) Tj ET
+BT /F3 9.2 Tf 0.120 0.200 0.270 rg 1 0 0 1 74.00 710.00 Tm (Lost \(radio\) | Found \(radio\)) Tj ET
+BT /F3 9.2 Tf 0.120 0.200 0.270 rg 1 0 0 1 74.00 692.00 Tm (Item name *             Category *) Tj ET
+BT /F3 9.2 Tf 0.120 0.200 0.270 rg 1 0 0 1 74.00 674.00 Tm (Date *                  Location *) Tj ET
+BT /F3 9.2 Tf 0.120 0.200 0.270 rg 1 0 0 1 74.00 656.00 Tm (Description * \(multi-line\)) Tj ET
+BT /F3 9.2 Tf 0.120 0.200 0.270 rg 1 0 0 1 74.00 638.00 Tm (Reporter name *         Contact *) Tj ET
+BT /F3 9.2 Tf 0.120 0.200 0.270 rg 1 0 0 1 74.00 620.00 Tm (Photo \(optional, max 4 MB\)) Tj ET
+BT /F3 9.2 Tf 0.120 0.200 0.270 rg 1 0 0 1 74.00 602.00 Tm ([ ] I confirm the information is accurate) Tj ET
+BT /F2 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 560.00 Tm (Wireframe D - Admin Dashboard) Tj ET
+0.70 w 0.38 0.47 0.55 RG 64 363 467 184 re S
+0.90 0.93 0.94 rg 64 523 467 24 re f
+BT /F3 9.2 Tf 0.120 0.200 0.270 rg 1 0 0 1 74.00 530.00 Tm (Admin navigation | Dashboard) Tj ET
+BT /F3 9.2 Tf 0.120 0.200 0.270 rg 1 0 0 1 74.00 512.00 Tm (Sign-in form \(before authentication\)) Tj ET
+BT /F3 9.2 Tf 0.120 0.200 0.270 rg 1 0 0 1 74.00 494.00 Tm (After authentication: report / lost / found / recovered totals) Tj ET
+BT /F3 9.2 Tf 0.120 0.200 0.270 rg 1 0 0 1 74.00 476.00 Tm (All reports table: item | status | location | date | actions) Tj ET
+BT /F3 9.2 Tf 0.120 0.200 0.270 rg 1 0 0 1 74.00 458.00 Tm (Actions: Mark recovered / revert | Delete) Tj ET
+BT /F2 18 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 339.00 Tm (9. Implementation and value delivery) Tj ET
+1.2 w 0.93 0.48 0.16 RG 58 331 479 1.2 re f
+BT /F2 13 Tf 0.830 0.390 0.090 rg 1 0 0 1 58.00 313.00 Tm (9.1 Technologies) Tj ET
+0.92 0.95 0.96 rg 58 267 479 26 re f
+0.78 0.83 0.86 RG 0.6 w 58 267 479 26 re S
+BT /F2 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 276.00 Tm (Technology) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 267 m 188 293 l S
+BT /F2 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 276.00 Tm (Use) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 237 479 26 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 246.00 Tm (HTML5) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 237 m 188 263 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 246.00 Tm (Semantic pages, forms, navigation, tables and accessible labels.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 207 479 26 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 216.00 Tm (CSS3) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 207 m 188 233 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 216.00 Tm (Responsive layouts, typography, colour, spacing and visual states.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 163 479 40 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 186.00 Tm (JavaScript) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 163 m 188 203 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 186.00 Tm (Validation, search/filter, rendering, Supabase requests and UI) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 172.00 Tm (feedback.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 133 479 26 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 142.00 Tm (Supabase Postgres) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 133 m 188 159 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 142.00 Tm (Shared persistent campus_items and admin_users records.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 103 479 26 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 112.00 Tm (Supabase Storage) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 103 m 188 129 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 112.00 Tm (Optional public item images in the item-images bucket.) Tj ET
+
+endstream
+endobj
+29 0 obj
+<< /Type /Page /Parent 5 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R >> >> /Contents 28 0 R >>
+endobj
+30 0 obj
+<< /Length 6107 >>
+stream
+BT /F3 9 Tf 0.360 0.420 0.480 rg 1 0 0 1 58.00 29.00 Tm (Campus Lost & Found | Project Report) Tj ET
+BT /F3 9 Tf 0.360 0.420 0.480 rg 1 0 0 1 507.00 29.00 Tm (13) Tj ET
+0.8 w 0.83 0.87 0.89 RG 58 43 m 537 43 l S
+0.78 0.83 0.86 RG 0.6 w 58 739 479 40 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 762.00 Tm (Supabase Auth + RLS) Tj ET
+0.78 0.83 0.86 RG 0.5 w 188 739 m 188 779 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 762.00 Tm (Administrator password sign-in and database-enforced privilege) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 193.00 748.00 Tm (checks.) Tj ET
+BT /F2 13 Tf 0.830 0.390 0.090 rg 1 0 0 1 58.00 727.00 Tm (9.2 Value creation and delivery) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 704.00 Tm (A regular user creates value by entering clear details and optionally an image. The) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 686.00 Tm (system stores that report centrally so other visitors can search it. A visitor can) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 668.00 Tm (contact the listed reporter to coordinate a claim. Administrators maintain) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 650.00 Tm (catalogue quality and update recovery status. This reduces repeated searching) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 632.00 Tm (across separate communication channels and gives campus support teams a shared) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 614.00 Tm (overview.) Tj ET
+BT /F2 13 Tf 0.830 0.390 0.090 rg 1 0 0 1 58.00 592.00 Tm (9.3 Security and privacy decisions) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 569.00 Tm (The browser contains only the Supabase publishable key, which is not an) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 551.00 Tm (administrative secret. Database Row Level Security is the actual authorization) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 533.00 Tm (boundary: public users can select and insert reports, while only authenticated user) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 515.00 Tm (IDs in admin_users can update or delete. Image upload is public in this prototype) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 497.00 Tm (and limited by file type and size policies; production use should add moderation,) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 479.00 Tm (rate limiting, retention rules and careful review of contact-data visibility.) Tj ET
+BT /F2 18 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 452.00 Tm (10. Testing and results) Tj ET
+1.2 w 0.93 0.48 0.16 RG 58 444 479 1.2 re f
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 426.00 Tm (Testing status is recorded honestly as of report preparation. The JavaScript syntax) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 408.00 Tm (and local page rendering were checked. Live Supabase requests could not be) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 390.00 Tm (completed from the development environment because DNS resolution to the project) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 372.00 Tm (endpoint failed; therefore database integration remains pending a reachable network) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 354.00 Tm (and completion of the SQL setup.) Tj ET
+0.92 0.95 0.96 rg 58 309 479 26 re f
+0.78 0.83 0.86 RG 0.6 w 58 309 479 26 re S
+BT /F2 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 318.00 Tm (Test) Tj ET
+0.78 0.83 0.86 RG 0.5 w 181 309 m 181 335 l S
+BT /F2 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 186.00 318.00 Tm (Expected result) Tj ET
+0.78 0.83 0.86 RG 0.5 w 321 309 m 321 335 l S
+BT /F2 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 326.00 318.00 Tm (Result / status) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 265 479 40 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 288.00 Tm (T-01 JavaScript parse) Tj ET
+0.78 0.83 0.86 RG 0.5 w 181 265 m 181 305 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 186.00 288.00 Tm (app.js passes Node syntax) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 186.00 274.00 Tm (check.) Tj ET
+0.78 0.83 0.86 RG 0.5 w 321 265 m 321 305 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 326.00 288.00 Tm (Passed.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 221 479 40 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 244.00 Tm (T-02 Local page render) Tj ET
+0.78 0.83 0.86 RG 0.5 w 181 221 m 181 261 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 186.00 244.00 Tm (Homepage and admin sign-in) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 186.00 230.00 Tm (page render locally.) Tj ET
+0.78 0.83 0.86 RG 0.5 w 321 221 m 321 261 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 326.00 244.00 Tm (Passed for page structure; cloud data) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 326.00 230.00 Tm (call unavailable.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 163 479 54 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 200.00 Tm (T-03 Invalid form) Tj ET
+0.78 0.83 0.86 RG 0.5 w 181 163 m 181 217 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 186.00 200.00 Tm (Required fields block) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 186.00 186.00 Tm (submission and show) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 186.00 172.00 Tm (validation.) Tj ET
+0.78 0.83 0.86 RG 0.5 w 321 163 m 321 217 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 326.00 200.00 Tm (Implemented; manual live database test) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 326.00 186.00 Tm (pending.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 105 479 54 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 142.00 Tm (T-04 Create report) Tj ET
+0.78 0.83 0.86 RG 0.5 w 181 105 m 181 159 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 186.00 142.00 Tm (Valid lost/found form) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 186.00 128.00 Tm (creates a persistent) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 186.00 114.00 Tm (database row.) Tj ET
+0.78 0.83 0.86 RG 0.5 w 321 105 m 321 159 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 326.00 142.00 Tm (Pending: Supabase SQL setup and reachable) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 326.00 128.00 Tm (endpoint.) Tj ET
+
+endstream
+endobj
+31 0 obj
+<< /Type /Page /Parent 5 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R >> >> /Contents 30 0 R >>
+endobj
+32 0 obj
+<< /Length 5550 >>
+stream
+BT /F3 9 Tf 0.360 0.420 0.480 rg 1 0 0 1 58.00 29.00 Tm (Campus Lost & Found | Project Report) Tj ET
+BT /F3 9 Tf 0.360 0.420 0.480 rg 1 0 0 1 507.00 29.00 Tm (14) Tj ET
+0.8 w 0.83 0.87 0.89 RG 58 43 m 537 43 l S
+0.78 0.83 0.86 RG 0.6 w 58 725 479 54 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 762.00 Tm (T-05 Search/filter) Tj ET
+0.78 0.83 0.86 RG 0.5 w 181 725 m 181 779 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 186.00 762.00 Tm (Search and category/status) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 186.00 748.00 Tm (filters narrow shared) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 186.00 734.00 Tm (records.) Tj ET
+0.78 0.83 0.86 RG 0.5 w 321 725 m 321 779 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 326.00 762.00 Tm (Implemented; live data test pending.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 667 479 54 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 704.00 Tm (T-06 Image upload) Tj ET
+0.78 0.83 0.86 RG 0.5 w 181 667 m 181 721 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 186.00 704.00 Tm (Supported image <=4 MB) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 186.00 690.00 Tm (appears in Storage and) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 186.00 676.00 Tm (detail page.) Tj ET
+0.78 0.83 0.86 RG 0.5 w 321 667 m 321 721 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 326.00 704.00 Tm (Pending: bucket setup and reachable) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 326.00 690.00 Tm (endpoint.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 609 479 54 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 646.00 Tm (T-07 Admin) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 632.00 Tm (authorization) Tj ET
+0.78 0.83 0.86 RG 0.5 w 181 609 m 181 663 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 186.00 646.00 Tm (Only an admin_users) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 186.00 632.00 Tm (identity can) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 186.00 618.00 Tm (update/delete.) Tj ET
+0.78 0.83 0.86 RG 0.5 w 321 609 m 321 663 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 326.00 646.00 Tm (Policy included; requires SQL setup and) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 326.00 632.00 Tm (admin account test.) Tj ET
+0.78 0.83 0.86 RG 0.6 w 58 565 479 40 re S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 63.00 588.00 Tm (T-08 Responsive layout) Tj ET
+0.78 0.83 0.86 RG 0.5 w 181 565 m 181 605 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 186.00 588.00 Tm (Navigation and content) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 186.00 574.00 Tm (reflow across widths.) Tj ET
+0.78 0.83 0.86 RG 0.5 w 321 565 m 321 605 l S
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 326.00 588.00 Tm (Responsive CSS implemented; device/manual) Tj ET
+BT /F1 9.5 Tf 0.100 0.160 0.220 rg 1 0 0 1 326.00 574.00 Tm (accessibility testing pending.) Tj ET
+BT /F2 13 Tf 0.830 0.390 0.090 rg 1 0 0 1 58.00 553.00 Tm (10.1 Acceptance criteria) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 530.00 Tm (- A valid report appears in the shared list after submission and refresh.) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 509.00 Tm (- Search and all provided filters return matching reports.) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 488.00 Tm (- A report details page displays the submitted information and contact link.) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 467.00 Tm (- A non-admin cannot change recovery status or delete a report, even by issuing) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 71.00 449.00 Tm (a direct database request.) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 428.00 Tm (- The public URL opens without downloading source files or requiring local) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 71.00 410.00 Tm (execution.) Tj ET
+BT /F2 18 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 384.00 Tm (11. Deployment, limitations and future work) Tj ET
+1.2 w 0.93 0.48 0.16 RG 58 376 479 1.2 re f
+BT /F2 13 Tf 0.830 0.390 0.090 rg 1 0 0 1 58.00 358.00 Tm (11.1 Deployment) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 335.00 Tm (The repository contains a GitHub Actions workflow for GitHub Pages. At the time) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 317.00 Tm (this report was prepared, Pages activation had not succeeded; GitHub reported that) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 299.00 Tm (the site needed Pages enabled/configured. The public website URL is therefore not) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 281.00 Tm (verified and must not be presented as a completed live deployment. After enabling) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 263.00 Tm (Settings > Pages > Build and deployment > GitHub Actions, confirm that the) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 245.00 Tm (deployment run succeeds and test the resulting URL.) Tj ET
+BT /F2 13 Tf 0.830 0.390 0.090 rg 1 0 0 1 58.00 223.00 Tm (11.2 Supabase setup) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 200.00 Tm (- Run supabase-schema.sql in Supabase Dashboard > SQL Editor.) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 179.00 Tm (- Create an admin user in Authentication > Users, then add its UUID to) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 71.00 161.00 Tm (public.admin_users.) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 140.00 Tm (- Use the supplied Project URL and publishable key in supabase-config.js; never) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 71.00 122.00 Tm (expose a service_role or secret key.) Tj ET
+
+endstream
+endobj
+33 0 obj
+<< /Type /Page /Parent 5 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R >> >> /Contents 32 0 R >>
+endobj
+34 0 obj
+<< /Length 3749 >>
+stream
+BT /F3 9 Tf 0.360 0.420 0.480 rg 1 0 0 1 58.00 29.00 Tm (Campus Lost & Found | Project Report) Tj ET
+BT /F3 9 Tf 0.360 0.420 0.480 rg 1 0 0 1 507.00 29.00 Tm (15) Tj ET
+0.8 w 0.83 0.87 0.89 RG 58 43 m 537 43 l S
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 776.00 Tm (- Test report submission, image upload, admin sign-in, recovery update and) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 71.00 758.00 Tm (deletion on the hosted site.) Tj ET
+BT /F2 13 Tf 0.830 0.390 0.090 rg 1 0 0 1 58.00 737.00 Tm (11.3 Limitations and future work) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 714.00 Tm (- No identity verification, private messaging or automated email notifications.) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 693.00 Tm (- Public report details include the contact information submitted by the) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 71.00 675.00 Tm (reporter; define an institutional privacy and retention policy before real) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 71.00 657.00 Tm (use.) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 636.00 Tm (- Public report creation and image upload need abuse controls such as rate) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 71.00 618.00 Tm (limiting, CAPTCHA, moderation and storage cleanup.) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 597.00 Tm (- The wireframes in this report are low-fidelity layout documentation; add real) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 71.00 579.00 Tm (deployment screenshots after Pages is successfully published.) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 558.00 Tm (- Future work: institutional single sign-on, verified handover, audit log,) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 71.00 540.00 Tm (moderation queue, accessibility audit, backups and multilingual interface.) Tj ET
+BT /F2 18 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 514.00 Tm (12. Conclusion and references) Tj ET
+1.2 w 0.93 0.48 0.16 RG 58 506 479 1.2 re f
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 488.00 Tm (Campus Lost & Found addresses the lack of a central way to publish and find campus) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 470.00 Tm (lost-property reports. The prototype presents a responsive interface, database) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 452.00 Tm (schema, storage approach and role-based administrative policies. The project is) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 434.00 Tm (ready for database setup and final end-to-end testing, but live Supabase) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 416.00 Tm (connectivity and public deployment must be verified before submission.) Tj ET
+BT /F2 13 Tf 0.830 0.390 0.090 rg 1 0 0 1 58.00 394.00 Tm (References) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 371.00 Tm (- Supabase. \(n.d.\). Supabase documentation: Database, Row Level Security,) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 71.00 353.00 Tm (Storage and Auth. https://supabase.com/docs) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 332.00 Tm (- Mozilla Developer Network. \(n.d.\). HTML, CSS and JavaScript documentation.) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 71.00 314.00 Tm (https://developer.mozilla.org/) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 293.00 Tm (- GitHub. \(n.d.\). GitHub Pages documentation. https://docs.github.com/pages) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 272.00 Tm (- WEB TECHNOLOGIES - INDIVIDUAL SEMESTER PROJECT ASSIGNMENT. User-provided) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 71.00 254.00 Tm (course brief \(PDF\), one page.) Tj ET
+BT /F1 12 Tf 0.090 0.160 0.230 rg 1 0 0 1 58.00 233.00 Tm (End of report.) Tj ET
+
+endstream
+endobj
+35 0 obj
+<< /Type /Page /Parent 5 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R >> >> /Contents 34 0 R >>
+endobj
+36 0 obj
+<< /Type /Catalog /Pages 5 0 R >>
+endobj
+xref
+0 37
+0000000000 65535 f 
+0000000015 00000 n 
+0000000114 00000 n 
+0000000212 00000 n 
+0000000307 00000 n 
+0000000407 00000 n 
+0000000562 00000 n 
+0000002166 00000 n 
+0000002322 00000 n 
+0000002837 00000 n 
+0000002993 00000 n 
+0000004541 00000 n 
+0000004699 00000 n 
+0000009243 00000 n 
+0000009401 00000 n 
+0000015449 00000 n 
+0000015607 00000 n 
+0000021274 00000 n 
+0000021432 00000 n 
+0000027754 00000 n 
+0000027912 00000 n 
+0000033159 00000 n 
+0000033317 00000 n 
+0000038094 00000 n 
+0000038252 00000 n 
+0000044898 00000 n 
+0000045056 00000 n 
+0000048831 00000 n 
+0000048989 00000 n 
+0000053135 00000 n 
+0000053293 00000 n 
+0000059453 00000 n 
+0000059611 00000 n 
+0000065214 00000 n 
+0000065372 00000 n 
+0000069174 00000 n 
+0000069332 00000 n 
+trailer
+<< /Size 37 /Root 36 0 R >>
+startxref
+69382
+%%EOF

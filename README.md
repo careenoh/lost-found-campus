@@ -9,6 +9,10 @@ Responsive campus lost-and-found application built with HTML, CSS, JavaScript an
 - Admin sign-in and protected report update/delete actions
 - Responsive pages for mobile, tablet and desktop
 
+## Project report
+
+`Campus-Lost-and-Found-Project-Report.pdf` contains the assignment report draft. Replace the student-information blanks and update the deployment/testing sections after GitHub Pages and Supabase have been verified. Regenerate it with `python3 create_project_report.py`.
+
 ## Set up Supabase
 
 1. Open the Supabase project and go to **SQL Editor**.
