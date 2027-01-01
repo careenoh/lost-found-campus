@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="sw">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ripoti Kitu - Campus Lost & Found</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 3 5 8v7c0 7.2 4.7 12.8 11 14 6.3-1.2 11-6.8 11-14V8L16 3Zm5.6 9.8-6.7 6.7-3.6-3.6 2.1-2.1 1.5 1.5 4.6-4.6 2.1 2.1Z"/></svg></span><span>Campus<span>Lost&Found</span></span></a>
+    <button class="menu-button" type="button" aria-label="Fungua menyu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav-links" aria-label="Menyu kuu"><a href="index.html">Nyumbani</a><a href="items.html">Tafuta Kitu</a><a class="active" href="report.html">Ripoti Kitu</a><a href="about.html">Juhudi Zetu</a></nav>
+  </header>
+  <main>
+    <section class="page-header"><span class="eyebrow">WASILISHA RIPOTI</span><h1>Tuambie kuhusu kitu</h1><p>Jaza taarifa zo zote ili iwe rahisi kumtafuta au kumrudisha mmiliki.</p></section>
+    <section class="form-layout">
+      <form id="reportForm" novalidate>
+        <h2>Taarifa za ripoti</h2>
+        <div class="form-grid">
+          <fieldset><legend>Unaripoti nini?</legend><div class="radio-cards"><label><input type="radio" name="status" value="lost" checked><span>🔍<b>Kimepotea</b></span></label><label><input type="radio" name="status" value="found"><span>📦<b>Kimepatikana</b></span></label></div></fieldset>
+          <label>Jina la kitu *<input name="title" type="text" required placeholder="mfano: Laptop ya Lenovo" minlength="3"></label>
+          <label>Aina ya kitu *<select name="category" required><option value="">Chagua aina</option><option>Elektroniki</option><option>Dawati</option><option>Vitabu</option><option>Mavazi</option><option>Vifaa vya kibinafsi</option><option>Vingine</option></select></label>
+          <label>Tarehe *<input name="date" type="date" required></label>
+          <label>Eneo *<input name="location" type="text" required placeholder="mfano: Library, Level 2"></label>
+          <label class="full">Maelezo *<textarea name="description" required minlength="10" rows="5" placeholder="Eleza rangi, alama, vifaa vilivyomo, au maelezo mengine..."></textarea></label>
+          <label>Jina lako *<input name="reporter" type="text" required placeholder="Jina kamili"></label>
+          <label>Barua pepe au simu *<input name="contact" type="text" required placeholder="example@mail.com / 0712..."></label>
+          <label class="full">Picha ya kitu<input name="image" type="file" accept="image/*"></label>
+        </div>
+        <label class="consent"><input type="checkbox" name="consent" required><span>Ninahakikisha taarifa nilizo toa ni sahihi.</span></label>
+        <p class="form-error" id="formError" role="alert"></p>
+        <button class="button button-primary form-submit" type="submit">Tuma ripoti <span>→</span></button>
+      </form>
+      <aside class="form-aside"><h3>Kidokezo cha usalama</h3><ul><li>Usitume namba nzima ya siri au PIN.</li><li>Hakikisha maelezo binafsi kwa njia ya usalama.</li><li>Wamiliki wanapaswa kuthibitisha alama maalum.</li></ul><div class="contact-box"><strong>Need help?</strong><p>Wasiliana na chuo kwa msaada zaidi.</p><a href="mailto:support@campuslf.ac.tz">support@campuslf.ac.tz</a></div></aside>
+    </section>
+  </main>
+  <footer><div class="footer-brand"><div class="brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 3 5 8v7c0 7.2 4.7 12.8 11 14 6.3-1.2 11-6.8 11-14V8L16 3Z"/></svg></span><span>Campus<span>Lost&Found</span></span></div><p>Vitu vyetu vinapotea, lakini si lazima viende milele.</p></div><div><h3>Menyu</h3><a href="index.html">Nyumbani</a><a href="items.html">Tafuta kitu</a><a href="report.html">Ripoti kitu</a></div><div><h3>Wasiliana</h3><a href="mailto:support@campuslf.ac.tz">support@campuslf.ac.tz</a></div></footer>
+  <script src="app.js"></script>
+</body>
+</html>

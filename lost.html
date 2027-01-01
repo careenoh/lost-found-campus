@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="sw"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Report Lost Item</title><link rel="stylesheet" href="styles.css"></head>
+<body><header class="topbar"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 3 5 8v7c0 7.2 4.7 12.8 11 14 6.3-1.2 11-6.8 11-14V8L16 3Z"/></svg></span><span>Campus<span>Lost&Found</span></span></a><button class="menu-button" type="button" aria-label="Fungua menyu" aria-expanded="false"><span></span><span></span><span></span></button><nav class="nav-links"><a href="index.html">Nyumbani</a><a href="items.html">Tafuta Kitu</a><a class="active" href="lost.html">Lost</a><a href="found.html">Found</a><a href="admin.html">Admin</a></nav></header>
+<main><section class="page-header"><span class="eyebrow">RIPOTI KITAKACHOPOTELEA</span><h1>Report Lost Item</h1><p>Toa taarifa kamili ili iwe rahisi kutambua kitu kilichopotea.</p></section>
+<section class="form-layout"><form id="reportForm" novalidate><input type="hidden" name="status" value="lost"><h2>Lost item details</h2><div class="form-grid">
+<label>Jina la kitu *<input name="title" type="text" required minlength="3" placeholder="Mfano: MacBook Pro"></label>
+<label>Aina ya kitu *<select name="category" required><option value="">Chagua aina</option><option>Elektroniki</option><option>Dawati</option><option>Vitabu</option><option>Mavazi</option><option>Vifaa vya kibinafsi</option><option>Vingine</option></select></label>
+<label>Tarehe iliyopotea *<input name="date" type="date" required></label>
+<label>Eneo ulipopoteza *<input name="location" type="text" required placeholder="Mfano: Library Level 2"></label>
+<label class="full">Maelezo ya kitu *<textarea name="description" rows="5" required minlength="10" placeholder="Rangi, brand, alama au maelezo ya pekee"></textarea></label>
+<label>Jina lako *<input name="reporter" type="text" required></label>
+<label>Barua pepe au simu *<input name="contact" type="text" required></label>
+<label class="full">Picha ya kitu<input name="image" type="file" accept="image/*"></label></div>
+<label class="consent"><input type="checkbox" name="consent" required><span>Ninahakikisha taarifa nilizo toa ni sahihi.</span></label><p class="form-error" id="formError" role="alert"></p><button class="button button-primary form-submit" type="submit">Wasilisha ripoti <span>→</span></button></form>
+<aside class="form-aside"><h3>Kidokezo cha usalama</h3><ul><li>Usitume PIN au namba ya siri.</li><li>Taja alama maalum zisizoonyeshwa kwa umma.</li><li>Wamiliki wanathibitisha vitu kwa maelezo.</li></ul></aside></section></main>
+<footer><div class="footer-brand"><div class="brand"><span class="brand-mark"><svg viewBox="0 0 32 32"><path d="M16 3 5 8v7c0 7.2 4.7 12.8 11 14 6.3-1.2 11-6.8 11-14V8L16 3Z"/></svg></span><span>Campus<span>Lost&Found</span></span></div><p>Vitu vyetu vinapotea, lakini si lazima viende milele.</p></div><div><h3>Menyu</h3><a href="items.html">Tafuta kitu</a><a href="lost.html">Ripoti lost</a><a href="found.html">Ripoti found</a></div><div><h3>Admin</h3><a href="admin.html">Dashboard</a></div></footer><script src="app.js"></script></body></html>

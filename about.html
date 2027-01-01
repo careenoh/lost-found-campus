@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="sw">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Juhudi Zetu - Campus Lost & Found</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 3 5 8v7c0 7.2 4.7 12.8 11 14 6.3-1.2 11-6.8 11-14V8L16 3Zm5.6 9.8-6.7 6.7-3.6-3.6 2.1-2.1 1.5 1.5 4.6-4.6 2.1 2.1Z"/></svg></span><span>Campus<span>Lost&Found</span></span></a>
+    <button class="menu-button" type="button" aria-label="Fungua menyu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav-links" aria-label="Menyu kuu"><a href="index.html">Nyumbani</a><a href="items.html">Tafuta Kitu</a><a href="report.html">Ripoti Kitu</a><a class="active" href="about.html">Juhudi Zetu</a></nav>
+  </header>
+  <main>
+    <section class="page-header"><span class="eyebrow">KUHUSU SISTEMU</span><h1>Tunaleta jamii karibu</h1><p>Campus Lost & Found ni mfumo wa kidijitali unaosaidia vitu vilivyopotea kurudi kwa wamiliki.</p></section>
+    <section class="about-layout">
+      <article class="about-copy"><span class="eyebrow">DHUMUNI LETU</span><h2>Kurahisisha urudishaji wa vitu chuoni</h2><p>Wanafunzi na wafanyakazi mara nyingi hukabiliwa na kupoteza vifaa muhimu. Tovuti hii inalenga kupunguza muda, kutangaza urudishanaji, na kuongeza uaminifu kupitia taarifa zilizothibitishwa.</p><h3>Malengo makuu</h3><ul><li>Kutoa mfumo rahisi wa kuripoti lost and found items.</li><li>Kuunganisha kitambulisho cha kitu na eneo la kupatikana.</li><li>Kupunguza matumizi ya mitume na matangazo yasiyofuatiliwa.</li></ul></article>
+      <aside class="persona-card"><div class="avatar">AM</div><div><span class="eyebrow">USER PERSONA</span><h3>Amina Mussa</h3><p><b>Umri:</b> 21 • Mwanafunzi wa CCNA</p><p><b>Goal:</b> Kuonamua vitu vyake haraka.</p><p><b>Need:</b> Orodha rahisi na taarifa za eneo.</p><p><b>Challenge:</b> Kutokushirikiana kwa makundi ya kitamaduni.</p></div></aside>
+    </section>
+    <section class="section"><div class="section-heading"><div><span class="eyebrow">DOCUMENTATION</span><h2>Diagrams na muundo wa mfumo</h2></div></div><div class="diagram-grid">
+      <article><h3>Sitemap</h3><pre>Nyumbani
+├── Tafuta Kitu
+├── Ripoti Kitu
+└── Juhudi Zetu</pre></article>
+      <article><h3>Use Case</h3><pre>Mtumiaji → Tafuta kitu
+Mtumiaji → Ripoti lost/found
+Mtumiaji → Wasiliana
+Msimamizi → Thibitisha ripoti
+Msimamizi → Sasisha hali</pre></article>
+      <article><h3>Context DFD</h3><pre>[Mtumiaji] → Taarifa → (SISTEMU)
+(SISTEMU) → Matokeo → [Mtumiaji]
+[Msimamizi] ↔ Taarifa ↔ (SISTEMU)</pre></article>
+      <article><h3>Entity Relationship</h3><pre>USER (1) — (M) REPORT
+REPORT (M) — (1) CATEGORY
+REPORT (1) — (M) MESSAGE
+USER (1) — (M) MESSAGE</pre></article>
+    </div></section>
+  </main>
+  <footer><div class="footer-brand"><div class="brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 3 5 8v7c0 7.2 4.7 12.8 11 14 6.3-1.2 11-6.8 11-14V8L16 3Z"/></svg></span><span>Campus<span>Lost&Found</span></span></div><p>Vitu vyetu vinapotea, lakini si lazima viende milele.</p></div><div><h3>Menyu</h3><a href="index.html">Nyumbani</a><a href="items.html">Tafuta kitu</a><a href="report.html">Ripoti kitu</a></div><div><h3>Wasiliana</h3><a href="mailto:support@campuslf.ac.tz">support@campuslf.ac.tz</a></div></footer>
+  <script src="app.js"></script>
+</body>
+</html>

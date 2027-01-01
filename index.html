@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="sw">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Campus Lost & Found - chombo cha kuratibu vitu vilivyopotea chuoni.">
+  <title>Campus Lost & Found</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Campus Lost and Found, ukurasa wa kwanza">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 3 5 8v7c0 7.2 4.7 12.8 11 14 6.3-1.2 11-6.8 11-14V8L16 3Zm5.6 9.8-6.7 6.7-3.6-3.6 2.1-2.1 1.5 1.5 4.6-4.6 2.1 2.1Z"/></svg></span>
+      <span>Campus<span>Lost&Found</span></span>
+    </a>
+    <button class="menu-button" type="button" aria-label="Fungua menyu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" aria-label="Menyu kuu">
+      <a class="active" href="index.html">Nyumbani</a>
+      <a href="items.html">Tafuta Kitu</a>
+      <a href="lost.html">Ripoti Lost</a>
+      <a href="found.html">Ripoti Found</a>
+      <a href="about.html">Juhudi Zetu</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">HUDUMA YA CHUO</span>
+        <h1>Je, umepoteza<br>au umepata kitu?</h1>
+        <p>Tunawasaidia wanafunzi na wafanyakazi kurudisha vitu vilivyopotea kwa wamiliki wao kwa haraka na kwa usalama.</p>
+        <form class="hero-search" id="homeSearch" role="search">
+          <label for="homeSearchInput" class="sr-only">Tafuta jina au eneo la kitu</label>
+          <span aria-hidden="true">⌕</span>
+          <input id="homeSearchInput" type="search" placeholder="Tafuta kitu au eneo..." autocomplete="off">
+          <button type="submit">Tafuta</button>
+        </form>
+        <div class="hero-actions">
+          <a class="button button-primary" href="report.html"><span>Ripoti sasa</span><span aria-hidden="true">→</span></a>
+          <a class="button button-secondary" href="items.html">Tafuta kitu</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Mchoro wa mifuko na vifaa vya kampasi">
+        <div class="search-card">
+          <span class="search-icon" aria-hidden="true"></span>
+          <div><small>Kitu kinachotafutwa</small><strong>Kadi ya usajili</strong></div>
+          <span class="status-dot"></span>
+        </div>
+        <div class="map-card">
+          <span class="map-pin pin-one"></span><span class="map-pin pin-two"></span><span class="map-pin pin-three"></span>
+          <svg viewBox="0 0 360 260" aria-hidden="true"><path d="M-20 210C35 170 65 215 110 180s65-88 125-55 60 70 145 44M-10 90c45 30 86 13 112-20s65-25 98 9 75 55 175 15" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="8 10"/></svg>
+        </div>
+        <div class="floating-item backpack"><span>🎒</span></div>
+        <div class="floating-item phone"><span>📱</span></div>
+        <div class="floating-item wallet"><span>👛</span></div>
+        <div class="floating-item keys"><span>🔑</span></div>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Takwimu za tovuti">
+      <div><strong id="totalItems">0</strong><span>Vitu vilivyoripotiwa</span></div>
+      <div><strong id="returnedItems">0</strong><span>Vimepatikana na kurudishwa</span></div>
+      <div><strong>24/7</strong><span>Ufikiaji wa tovuti</span></div>
+      <div><strong>&lt; 2h</strong><span>Wastani wa majibu</span></div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <div><span class="eyebrow">KARIBU KARIBU</span><h2>Vitu vilivyoripotiwa hivi punde</h2></div>
+        <a class="text-link" href="items.html">Tazama vyote <span>→</span></a>
+      </div>
+      <div class="items-grid" id="recentItems"></div>
+    </section>
+
+    <section class="how">
+      <div class="section-heading">
+        <div><span class="eyebrow">RAHISI NA SULHU</span><h2>Jinsi inavyofanya kazi</h2></div>
+      </div>
+      <div class="steps">
+        <article><span class="step-number">01</span><div class="step-icon">🔎</div><h3>Tafuta</h3><p>Chunguza orodha ya vitu vilivyopatikana au vilivyopotea katika eneo lako.</p></article>
+        <article><span class="step-number">02</span><div class="step-icon">📝</div><h3>Ripoti</h3><p>Weka taarifa kamili, picha, na mahali ulipopoteza au kupatikana kitu.</p></article>
+        <article><span class="step-number">03</span><div class="step-icon">🤝</div><h3>Unganisha</h3><p>Wasiliana na timu kwa uthibitisho na urudishwe wa kitu kwa usalama.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand"><div class="brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 3 5 8v7c0 7.2 4.7 12.8 11 14 6.3-1.2 11-6.8 11-14V8L16 3Zm5.6 9.8-6.7 6.7-3.6-3.6 2.1-2.1 1.5 1.5 4.6-4.6 2.1 2.1Z"/></svg></span><span>Campus<span>Lost&Found</span></span></div><p>Vitu vyetu vinapotea, lakini si lazima viende milele.</p></div>
+    <div><h3>Menyu</h3><a href="index.html">Nyumbani</a><a href="items.html">Tafuta kitu</a><a href="report.html">Ripoti kitu</a></div>
+    <div><h3>Wasiliana</h3><a href="mailto:support@campuslf.ac.tz">support@campuslf.ac.tz</a><a href="tel:+255700000000">+255 700 000 000</a></div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
