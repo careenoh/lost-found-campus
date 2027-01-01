@@ -66,8 +66,11 @@
     var returnedEl = document.getElementById("returnedItems");
     if (totalEl) totalEl.textContent = items.length;
     if (returnedEl) returnedEl.textContent = returned;
-    var recent = document.getElementById("recentItems");
-    if (recent) recent.innerHTML = items.slice().sort(function (a,b) { return (b.createdAt || "").localeCompare(a.createdAt || ""); }).slice(0,3).map(itemCard).join("");
+    var recentByAge = items.slice().sort(function (a,b) { return (b.createdAt || "").localeCompare(a.createdAt || ""); });
+    var recentLost = document.getElementById("recentLostItems");
+    var recentFound = document.getElementById("recentFoundItems");
+    if (recentLost) recentLost.innerHTML = recentByAge.filter(function (item) { return item.status === "lost" && !item.recovered; }).slice(0,3).map(itemCard).join("") || '<div class="empty-state">Hakuna ripoti ya kitu kilichopotea.</div>';
+    if (recentFound) recentFound.innerHTML = recentByAge.filter(function (item) { return item.status === "found" && !item.recovered; }).slice(0,3).map(itemCard).join("") || '<div class="empty-state">Hakuna ripoti ya kitu kilichopatikana.</div>';
     var homeSearch = document.getElementById("homeSearch");
     if (homeSearch) homeSearch.addEventListener("submit", function (event) {
       event.preventDefault();
@@ -85,6 +88,7 @@
     var count = document.getElementById("resultCount");
     var params = new URLSearchParams(window.location.search);
     if (params.get("q") && search) search.value = params.get("q");
+    if (params.get("status") && status) status.value = params.get("status");
     function filter() {
       var q = (search.value || "").toLowerCase();
       var cat = category.value;
